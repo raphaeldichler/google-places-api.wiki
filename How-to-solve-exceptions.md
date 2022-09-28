@@ -9,10 +9,12 @@ If you have a problem that is not solved here or does not work, then [create an 
 # Exceptions
 
 ## [ApiKeyNotFoundException](https://github.com/raphaeldichler/google-places-api/blob/master/src/main/java/net/plyse/google/api/place/exception/ApiKeyNotFoundException.java) 
-An ApiKeyNotFoundException occurs when no API key is found. This API key is needed to make valid requests to the Google Places API. Without it it is not possible to make any requests.
-### What can be the problem and how to fix ist
-The problem is that no API key was found in the `config.properties` file. [Here](www.example.com) you can see how to solve it. 
+
+The system searches for a `config.properties` file under `/src/main/reresources/`. If this file is missing or the API key was saved under the wrong key-value-pair, this error occurs. You just have to save the API key in the config file under the key `google.api.places.api-key`. 
 
 
+<p align="center">
+  <img src="https://github.com/raphaeldichler/google-places-api/blob/master/.github/apiKeyNotFoundExceptionSolution.gif" alt="drawing" width="800"/>
+</p>
 
 
